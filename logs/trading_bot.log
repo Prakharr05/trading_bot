@@ -1,0 +1,10 @@
+2026-04-22 23:28:29,356 | INFO     | trading_bot.client | client.py:112 | Ping OK — testnet reachable at https://testnet.binancefuture.com
+2026-04-22 23:28:29,356 | INFO     | trading_bot.orders | orders.py:40 | Building MARKET order: BUY BTCUSDT qty=0.01
+2026-04-22 23:28:29,356 | INFO     | trading_bot.client | client.py:126 | Placing order — symbol=BTCUSDT side=BUY type=MARKET qty=0.01 price=None stopPrice=None
+2026-04-22 23:28:29,531 | ERROR    | trading_bot.client | client.py:100 | Binance API error on /fapi/v1/order — code=-2015 msg=Invalid API-key, IP, or permissions for action
+2026-04-22 23:28:29,545 | ERROR    | trading_bot | cli.py:210 | Order rejected by Binance: Invalid API-key, IP, or permissions for action (code=-2015)
+2026-04-22 23:32:36,459 | INFO     | trading_bot.client | client.py:112 | Ping OK — testnet reachable at https://testnet.binancefuture.com
+2026-04-22 23:32:36,459 | INFO     | trading_bot.orders | orders.py:40 | Building MARKET order: BUY BTCUSDT qty=0.01
+2026-04-22 23:32:36,459 | INFO     | trading_bot.client | client.py:126 | Placing order — symbol=BTCUSDT side=BUY type=MARKET qty=0.01 price=None stopPrice=None
+2026-04-22 23:32:36,641 | ERROR    | trading_bot.client | client.py:100 | Binance API error on /fapi/v1/order — code=-2015 msg=Invalid API-key, IP, or permissions for action
+2026-04-22 23:32:36,641 | ERROR    | trading_bot | cli.py:210 | Order rejected by Binance: Invalid API-key, IP, or permissions for action (code=-2015)
